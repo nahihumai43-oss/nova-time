@@ -18,7 +18,7 @@ jobs:
           python-version: '3.11'
       - name: Update playlist
         env:
-          PLAYLIST_URL: ${{ vars.PLAYLIST_URL }}
+          PLAYLIST_URL: https://df6d.short.gy/sbos.m3u
         run: python update.py
       - name: Commit playlist
         run: |
